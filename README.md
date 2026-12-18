@@ -3,7 +3,7 @@
 
 I am an **IT infrastructure and enterprise technology professional with nearly 27 years of hands-on experience**, beginning my career in Help Desk in **1379 SH**. I have worked with organizations in the trading and construction sectors and on oil and gas projects, designing, implementing, deploying, troubleshooting, and supporting business-critical technology environments.
 
-My background combines practical infrastructure engineering with solution architecture and delivery. I have worked across enterprise platforms from **Symantec, Dell EMC, Microsoft, and VMware**, alongside storage, networking, collaboration, data protection, monitoring, and unified communications technologies.
+My background combines practical infrastructure engineering with solution architecture and delivery. My work has covered enterprise systems, infrastructure, virtualization, storage, networking, collaboration, data protection, monitoring, and unified communications.
 
 Over the past seven years, I have increasingly focused on helping organizations adopt modern technologies through **practical, fast, and cost-effective solutions**—from understanding operational requirements and selecting the right architecture to implementation, root-cause troubleshooting, and ongoing support.
 
@@ -14,22 +14,23 @@ My principle is simple: technology should solve a real business problem, work re
 ## Professional Experience & Core Expertise
 
 ### Enterprise Systems & Collaboration
-- Microsoft enterprise environments and Exchange Server infrastructure planning
-- VMware virtualization architecture, implementation, and troubleshooting
-- Skype for Business planning and enterprise collaboration
+- Enterprise infrastructure planning, implementation, and support
+- Virtualization and enterprise systems architecture
+- Business communication and collaboration environments
 
 ### Networking & Unified Communications
 - Network planning, architecture, design, and troubleshooting
-- PBX systems, VoIP gateways, and Ubiquiti (UBNT) solutions
+- Voice communication systems and IP-based telephony
 
 ### Storage, Data Protection & Infrastructure
-- Dell EMC enterprise infrastructure and storage
-- NetApp storage solutions
-- Symantec enterprise products and data protection technologies
+- Enterprise storage architecture and implementation
+- Backup, recovery, and data protection
+- Infrastructure lifecycle planning and operational support
 
 ### Monitoring & IT Operations
-- SolarWinds and ManageEngine
-- Infrastructure monitoring, operational troubleshooting, and service reliability
+- Infrastructure monitoring and service availability
+- Operational troubleshooting and root-cause analysis
+- Reliability, performance, and incident resolution
 
 My experience is rooted in **hands-on delivery**: translating designs into working systems, resolving complex infrastructure issues, and supporting business-critical environments.
 
@@ -42,32 +43,32 @@ I am the creator and builder of **[VORTEX](https://github.com/Shahzad55/vortex-a
 - **Live application:** [chat.rsps.ir](https://chat.rsps.ir/)
 - **Source code:** [github.com/Shahzad55/vortex-ai](https://github.com/Shahzad55/vortex-ai)
 
-VORTEX brings together AI chat, model routing, conversation memory, browser workflows, an OpenAI-compatible API, and user-authorized integrations in one workspace. I lead its product direction and work across architecture, implementation, security boundaries, operational design, and user experience.
+VORTEX brings together AI chat, model orchestration, conversation memory, browser workflows, an API, and user-authorized integrations in one workspace. I lead its product direction and work across architecture, implementation, security boundaries, operational design, and user experience.
 
 ### Engineering focus
-- Cloudflare-first application architecture using Workers, D1, Workers AI, AI Gateway, Vectorize, and Browser Run
-- Multi-model AI integration, routing, and practical tool workflows
+- Cloudflare-first application architecture
+- Multi-model AI integration, orchestration, and practical tool workflows
 - User-scoped authorization, credential isolation, privacy, and auditable operations
-- Conversation memory kept separate from private document knowledge and retrieval
+- Secure handling of conversation context and organizational information
 - Performance, maintainability, predictable operating costs, and financial safeguards
 - Multilingual product experience and accessible interface design
 - GitHub-based engineering workflow with automated validation and Cloudflare deployment
 
 ### Product direction
-The next stage of VORTEX is focused on making AI useful for document-centric teams: helping people work with organizational knowledge and documents through a secure, practical assistant. This direction includes private RAG and Knowledge Spaces, with organization-level capabilities clearly treated as roadmap work until implementation and production readiness are verified.
+The next stage of VORTEX is focused on making AI useful for document-centric teams: helping people work with organizational knowledge and business documents through a secure, practical assistant. Organizational capabilities will be introduced progressively, with their status and production readiness made clear.
 
 I believe AI products should be more than a chat interface: they should be useful, secure by default, understandable to operate, and economically sustainable.
 
 ---
 
-## Technologies & Platforms
+## Areas of Expertise
 
-**Enterprise infrastructure:** Microsoft, Exchange Server, VMware  
-**Networking & voice:** Enterprise networking, Ubiquiti, PBX, VoIP gateways  
-**Storage & protection:** Dell EMC, NetApp, Symantec  
-**Monitoring:** SolarWinds, ManageEngine  
-**Cloud & AI:** Cloudflare Workers, D1, Workers AI, AI Gateway, Vectorize, Browser Run  
-**Application engineering:** JavaScript, TypeScript, React, Node.js, Git, GitHub, CI/CD
+**Enterprise IT:** Infrastructure architecture, enterprise systems, virtualization, and collaboration  
+**Networking:** Network design, IP communications, and unified communications  
+**Data infrastructure:** Storage, backup, recovery, and data protection  
+**IT operations:** Monitoring, availability, performance, and troubleshooting  
+**Cloud & AI:** Cloud-native architecture, AI applications, model orchestration, and secure integrations  
+**Application engineering:** Software delivery, web application architecture, version control, and CI/CD
 
 ---
 
