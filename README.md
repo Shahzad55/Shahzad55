@@ -3,7 +3,7 @@
 
 I am an **IT infrastructure and enterprise technology professional with nearly 27 years of hands-on experience**, beginning my career in Help Desk in **1379 SH**. I have worked with organizations in the trading and construction sectors and on oil and gas projects, designing, implementing, deploying, troubleshooting, and supporting business-critical technology environments.
 
-My background combines practical infrastructure engineering with solution architecture and delivery. I have worked across enterprise platforms from **Cisco, Symantec, Dell EMC, Microsoft, and VMware**, alongside storage, networking, collaboration, data protection, monitoring, and unified communications technologies.
+My background combines practical infrastructure engineering with solution architecture and delivery. I have worked across enterprise platforms from **Symantec, Dell EMC, Microsoft, and VMware**, alongside storage, networking, collaboration, data protection, monitoring, and unified communications technologies.
 
 Over the past seven years, I have increasingly focused on helping organizations adopt modern technologies through **practical, fast, and cost-effective solutions**—from understanding operational requirements and selecting the right architecture to implementation, root-cause troubleshooting, and ongoing support.
 
@@ -19,7 +19,6 @@ My principle is simple: technology should solve a real business problem, work re
 - Skype for Business planning and enterprise collaboration
 
 ### Networking & Unified Communications
-- Cisco enterprise networking
 - Network planning, architecture, design, and troubleshooting
 - PBX systems, VoIP gateways, and Ubiquiti (UBNT) solutions
 
@@ -51,7 +50,7 @@ VORTEX brings together AI chat, model routing, conversation memory, browser work
 - User-scoped authorization, credential isolation, privacy, and auditable operations
 - Conversation memory kept separate from private document knowledge and retrieval
 - Performance, maintainability, predictable operating costs, and financial safeguards
-- Persian and RTL-first product experience alongside multilingual support
+- Multilingual product experience and accessible interface design
 - GitHub-based engineering workflow with automated validation and Cloudflare deployment
 
 ### Product direction
@@ -64,7 +63,7 @@ I believe AI products should be more than a chat interface: they should be usefu
 ## Technologies & Platforms
 
 **Enterprise infrastructure:** Microsoft, Exchange Server, VMware  
-**Networking & voice:** Cisco, Ubiquiti, PBX, VoIP gateways  
+**Networking & voice:** Enterprise networking, Ubiquiti, PBX, VoIP gateways  
 **Storage & protection:** Dell EMC, NetApp, Symantec  
 **Monitoring:** SolarWinds, ManageEngine  
 **Cloud & AI:** Cloudflare Workers, D1, Workers AI, AI Gateway, Vectorize, Browser Run  
@@ -79,34 +78,6 @@ I believe AI products should be more than a chat interface: they should be usefu
 - **Business-focused technology decisions:** consider fit, delivery speed, maintainability, security, and total cost of ownership.
 - **Practical innovation:** adopt new technologies when they create measurable value, while evaluating maturity and production risks.
 - **Continuous learning through building:** learn by designing, implementing, testing, operating, and improving real systems.
-
----
-
-## معرفی فارسی
-
-من متخصص زیرساخت فناوری اطلاعات و راهکارهای سازمانی هستم و **نزدیک به ۲۷ سال تجربه عملی** در طراحی، پیاده‌سازی، راه‌اندازی و رفع اشکال سامانه‌های سازمانی دارم. فعالیت حرفه‌ای خود را در سال **۱۳۷۹** از واحد Help Desk آغاز کردم و در شرکت‌های بازرگانی، ساختمانی و پروژه‌های نفت و گاز فعالیت داشته‌ام.
-
-در طول این سال‌ها با راهکارها و محصولات سازمانی شرکت‌های **Cisco، Symantec، Dell EMC، Microsoft و VMware** کار کرده‌ام. حوزه فعالیت من شامل طراحی و اجرای زیرساخت، شبکه، مجازی‌سازی، ذخیره‌سازی، امنیت و حفاظت از داده‌ها، سامانه‌های ارتباطی و پایش زیرساخت بوده است.
-
-در هفت سال اخیر، تمرکز من بیشتر بر ارائه و اجرای راهکارهای فناوری جدید، سریع و مقرون‌به‌صرفه برای سازمان‌های بزرگ و کوچک بوده است؛ از شناخت نیاز و انتخاب معماری مناسب تا پیاده‌سازی، عیب‌یابی ریشه‌ای و پشتیبانی.
-
-### پروژه VORTEX
-
-در کنار تجربه زیرساخت سازمانی، خالق و توسعه‌دهنده **[VORTEX — هوش برتر](https://github.com/Shahzad55/vortex-ai)** هستم؛ یک محیط کاری هوش مصنوعی چندمدلی با معماری Cloudflare-native.
-
-VORTEX با هدف یکپارچه‌سازی گفت‌وگو با مدل‌های هوش مصنوعی، مسیریابی مدل‌ها، حافظه گفتگو، ابزارهای مرورگر، API و اتصال‌های مجاز کاربران توسعه داده می‌شود.
-
-تمرکز فنی من در این پروژه:
-- طراحی معماری Cloudflare-first و استفاده از فناوری‌های Workers، D1، Workers AI، AI Gateway و Vectorize
-- یکپارچه‌سازی مدل‌ها و ابزارهای هوش مصنوعی
-- طراحی مرزهای امنیتی، مجوزهای دسترسی و جداسازی اطلاعات کاربران
-- توسعه حافظه گفتگو و مسیرهای بازیابی دانش سازمانی (RAG)
-- توجه به هزینه، کارایی، نگهداری‌پذیری و آمادگی عملیاتی
-- طراحی تجربه فارسی و راست‌چین (RTL) به‌عنوان یکی از نیازهای اصلی محصول
-
-جهت‌گیری بعدی VORTEX، کمک به تیم‌ها برای کار امن و مؤثر با اسناد و دانش سازمانی است. قابلیت‌های در حال طراحی و توسعه، تا زمان پیاده‌سازی و تأیید در محیط عملیاتی، به‌عنوان نقشه راه معرفی می‌شوند نه امکانات قطعی محصول.
-
-برای من فناوری زمانی ارزشمند است که یک مسئله واقعی را حل کند و در عمل **قابل‌اتکا، امن، قابل‌نگهداری و متناسب با هزینه سازمان** باشد.
 
 ---
 
