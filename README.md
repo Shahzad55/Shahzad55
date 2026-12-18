@@ -14,7 +14,7 @@ My approach is straightforward: understand the operational need, choose the righ
 ### Enterprise Systems & Collaboration
 - Microsoft Exchange Server — High-Level Design (HLD) and infrastructure planning
 - VMware — virtualization architecture, deployment, and troubleshooting
-- Skype for Business — planning and solution implementation
+- Skype for Business — planning
 - Microsoft enterprise environments
 
 ### Networking & Unified Communications
@@ -87,7 +87,7 @@ The roadmap also explores secure knowledge workflows and Retrieval-Augmented Gen
 **حوزه‌های اصلی تجربه من:**
 - طراحی سطح‌بالا و برنامه‌ریزی زیرساخت Microsoft Exchange Server
 - مجازی‌سازی و راهکارهای VMware
-- برنامه‌ریزی و پیاده‌سازی Skype for Business
+- برنامه‌ریزی Skype for Business
 - زیرساخت‌ها و محصولات Cisco، Dell EMC و NetApp
 - راهکارهای Symantec، SolarWinds و ManageEngine
 - طراحی و برنامه‌ریزی شبکه، سامانه‌های PBX، درگاه‌های VoIP و تجهیزات Ubiquiti
