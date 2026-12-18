@@ -1,27 +1,27 @@
 # Shahzad
-### Enterprise IT Infrastructure • Systems & Network Architecture • Cloud & AI Solutions
+### Enterprise IT & Infrastructure Architect • Cloud-Native AI Product Builder
 
-I am an **IT infrastructure and enterprise technology professional with nearly 27 years of hands-on experience**, beginning my career in Help Desk in **1379 SH**. I have worked with organizations across the trading and construction sectors, as well as oil and gas projects, focusing on the design, implementation, deployment, troubleshooting, and support of enterprise technology environments.
+I am an **IT infrastructure and enterprise technology professional with nearly 27 years of hands-on experience**, beginning my career in Help Desk in **1379 SH**. I have worked with organizations in the trading and construction sectors and on oil and gas projects, designing, implementing, deploying, troubleshooting, and supporting business-critical technology environments.
 
-Over the past seven years, my work has increasingly focused on helping organizations of different sizes adopt modern technologies through **practical, fast, and cost-effective solutions**—from technical planning and architecture to implementation and root-cause troubleshooting.
+My background combines practical infrastructure engineering with solution architecture and delivery. I have worked across enterprise platforms from **Cisco, Symantec, Dell EMC, Microsoft, and VMware**, alongside storage, networking, collaboration, data protection, monitoring, and unified communications technologies.
 
-My approach is straightforward: understand the operational need, choose the right technology for the environment, implement it carefully, and make sure it can be supported and maintained.
+Over the past seven years, I have increasingly focused on helping organizations adopt modern technologies through **practical, fast, and cost-effective solutions**—from understanding operational requirements and selecting the right architecture to implementation, root-cause troubleshooting, and ongoing support.
+
+My principle is simple: technology should solve a real business problem, work reliably in production, remain maintainable, and make financial sense.
 
 ---
 
 ## Professional Experience & Core Expertise
 
 ### Enterprise Systems & Collaboration
-- Microsoft Exchange Server — High-Level Design (HLD) and infrastructure planning
-- VMware — virtualization architecture, deployment, and troubleshooting
-- Skype for Business — planning
-- Microsoft enterprise environments
+- Microsoft enterprise environments and Exchange Server infrastructure planning
+- VMware virtualization architecture, implementation, and troubleshooting
+- Skype for Business planning and enterprise collaboration
 
 ### Networking & Unified Communications
 - Cisco enterprise networking
-- Network planning, architecture, and design
-- PBX systems and VoIP gateways
-- Ubiquiti (UBNT) networking solutions
+- Network planning, architecture, design, and troubleshooting
+- PBX systems, VoIP gateways, and Ubiquiti (UBNT) solutions
 
 ### Storage, Data Protection & Infrastructure
 - Dell EMC enterprise infrastructure and storage
@@ -29,52 +29,56 @@ My approach is straightforward: understand the operational need, choose the righ
 - Symantec enterprise products and data protection technologies
 
 ### Monitoring & IT Operations
-- SolarWinds
-- ManageEngine
+- SolarWinds and ManageEngine
 - Infrastructure monitoring, operational troubleshooting, and service reliability
 
-My experience is rooted in **hands-on delivery**: turning designs into working systems, resolving complex infrastructure issues, and supporting business-critical environments.
+My experience is rooted in **hands-on delivery**: translating designs into working systems, resolving complex infrastructure issues, and supporting business-critical environments.
 
 ---
 
-## Building VORTEX — Cloudflare-Native AI
+## Building VORTEX — Superior Intelligence Vortex
 
-I am the creator and builder of **[VORTEX — Superior Intelligence Vortex](https://github.com/Shahzad55/vortex-ai)**, an evolving AI workspace built around a Cloudflare-first architecture.
+I am the creator and builder of **[VORTEX](https://github.com/Shahzad55/vortex-ai)**, a Cloudflare-native, multi-model AI workspace.
 
-VORTEX brings together AI chat, model routing, conversation memory, browser workflows, API access, and user-authorized integrations in one workspace.
+- **Live application:** [chat.rsps.ir](https://chat.rsps.ir/)
+- **Source code:** [github.com/Shahzad55/vortex-ai](https://github.com/Shahzad55/vortex-ai)
 
-**Live workspace:** [chat.rsps.ir](https://chat.rsps.ir/)  
-**Source code:** [github.com/Shahzad55/vortex-ai](https://github.com/Shahzad55/vortex-ai)
+VORTEX brings together AI chat, model routing, conversation memory, browser workflows, an OpenAI-compatible API, and user-authorized integrations in one workspace. I lead its product direction and work across architecture, implementation, security boundaries, operational design, and user experience.
 
-I work on VORTEX across product direction, architecture, implementation, and operational design. Its engineering approach emphasizes:
+### Engineering focus
+- Cloudflare-first application architecture using Workers, D1, Workers AI, AI Gateway, Vectorize, and Browser Run
+- Multi-model AI integration, routing, and practical tool workflows
+- User-scoped authorization, credential isolation, privacy, and auditable operations
+- Conversation memory kept separate from private document knowledge and retrieval
+- Performance, maintainability, predictable operating costs, and financial safeguards
+- Persian and RTL-first product experience alongside multilingual support
+- GitHub-based engineering workflow with automated validation and Cloudflare deployment
 
-- Cloudflare-native infrastructure and edge-first application design
-- Practical integration of AI models and tools
-- Security, user authorization, and clear data boundaries
-- Maintainability, performance, and predictable operating costs
-- Persian and right-to-left (RTL) experience as first-class product requirements
+### Product direction
+The next stage of VORTEX is focused on making AI useful for document-centric teams: helping people work with organizational knowledge and documents through a secure, practical assistant. This direction includes private RAG and Knowledge Spaces, with organization-level capabilities clearly treated as roadmap work until implementation and production readiness are verified.
 
-The roadmap also explores secure knowledge workflows and Retrieval-Augmented Generation (RAG) for organizational documents. These are evolving engineering priorities; they should not be confused with features that are already generally available in production.
+I believe AI products should be more than a chat interface: they should be useful, secure by default, understandable to operate, and economically sustainable.
 
 ---
 
 ## Technologies & Platforms
 
-**Enterprise:** Microsoft Exchange Server, VMware, Skype for Business  
-**Networking & Voice:** Cisco, Ubiquiti, PBX, VoIP gateways  
-**Storage & Protection:** Dell EMC, NetApp, Symantec  
+**Enterprise infrastructure:** Microsoft, Exchange Server, VMware  
+**Networking & voice:** Cisco, Ubiquiti, PBX, VoIP gateways  
+**Storage & protection:** Dell EMC, NetApp, Symantec  
 **Monitoring:** SolarWinds, ManageEngine  
-**Cloud & AI:** Cloudflare Workers, D1, Vectorize, Workers AI, AI Gateway, Browser Run  
-**Application Engineering:** JavaScript, TypeScript, React, Node.js, Git, GitHub, CI/CD
+**Cloud & AI:** Cloudflare Workers, D1, Workers AI, AI Gateway, Vectorize, Browser Run  
+**Application engineering:** JavaScript, TypeScript, React, Node.js, Git, GitHub, CI/CD
 
 ---
 
 ## How I Work
 
-- **Architecture with implementation in mind:** designs must translate into reliable working systems.
-- **Troubleshooting at the root cause:** focus on identifying and resolving the underlying issue, not just the symptom.
-- **Technology with a business purpose:** prioritize fit, speed, maintainability, and total cost of ownership.
-- **Continuous learning through delivery:** evaluate new technologies and apply them where they solve a real problem.
+- **Architecture grounded in implementation:** a design must translate into a reliable working system.
+- **Root-cause troubleshooting:** solve the underlying problem, not just the visible symptom.
+- **Business-focused technology decisions:** consider fit, delivery speed, maintainability, security, and total cost of ownership.
+- **Practical innovation:** adopt new technologies when they create measurable value, while evaluating maturity and production risks.
+- **Continuous learning through building:** learn by designing, implementing, testing, operating, and improving real systems.
 
 ---
 
@@ -82,21 +86,28 @@ The roadmap also explores secure knowledge workflows and Retrieval-Augmented Gen
 
 من متخصص زیرساخت فناوری اطلاعات و راهکارهای سازمانی هستم و **نزدیک به ۲۷ سال تجربه عملی** در طراحی، پیاده‌سازی، راه‌اندازی و رفع اشکال سامانه‌های سازمانی دارم. فعالیت حرفه‌ای خود را در سال **۱۳۷۹** از واحد Help Desk آغاز کردم و در شرکت‌های بازرگانی، ساختمانی و پروژه‌های نفت و گاز فعالیت داشته‌ام.
 
-در هفت سال اخیر، تمرکز اصلی من ارائه و اجرای راهکارهای جدید، سریع و مقرون‌به‌صرفه برای سازمان‌های بزرگ و کوچک بوده است؛ از بررسی نیاز و طراحی فنی تا پیاده‌سازی، عیب‌یابی و پشتیبانی.
+در طول این سال‌ها با راهکارها و محصولات سازمانی شرکت‌های **Cisco، Symantec، Dell EMC، Microsoft و VMware** کار کرده‌ام. حوزه فعالیت من شامل طراحی و اجرای زیرساخت، شبکه، مجازی‌سازی، ذخیره‌سازی، امنیت و حفاظت از داده‌ها، سامانه‌های ارتباطی و پایش زیرساخت بوده است.
 
-**حوزه‌های اصلی تجربه من:**
-- طراحی سطح‌بالا و برنامه‌ریزی زیرساخت Microsoft Exchange Server
-- مجازی‌سازی و راهکارهای VMware
-- برنامه‌ریزی Skype for Business
-- زیرساخت‌ها و محصولات Cisco، Dell EMC و NetApp
-- راهکارهای Symantec، SolarWinds و ManageEngine
-- طراحی و برنامه‌ریزی شبکه، سامانه‌های PBX، درگاه‌های VoIP و تجهیزات Ubiquiti
+در هفت سال اخیر، تمرکز من بیشتر بر ارائه و اجرای راهکارهای فناوری جدید، سریع و مقرون‌به‌صرفه برای سازمان‌های بزرگ و کوچک بوده است؛ از شناخت نیاز و انتخاب معماری مناسب تا پیاده‌سازی، عیب‌یابی ریشه‌ای و پشتیبانی.
 
-در کنار تجربه‌ی زیرساخت سازمانی، خالق و توسعه‌دهنده‌ی **VORTEX** هستم؛ یک محیط کاری هوش مصنوعی با معماری Cloudflare-first که با هدف ترکیب مدل‌های هوش مصنوعی، حافظه گفتگو، ابزارها و یک تجربه‌ی یکپارچه در حال توسعه است.
+### پروژه VORTEX
 
-برای من فناوری زمانی ارزشمند است که یک مسئله واقعی را حل کند: **قابل‌اتکا، قابل‌نگهداری، امن و متناسب با هزینه‌ی سازمان.**
+در کنار تجربه زیرساخت سازمانی، خالق و توسعه‌دهنده **[VORTEX — هوش برتر](https://github.com/Shahzad55/vortex-ai)** هستم؛ یک محیط کاری هوش مصنوعی چندمدلی با معماری Cloudflare-native.
+
+VORTEX با هدف یکپارچه‌سازی گفت‌وگو با مدل‌های هوش مصنوعی، مسیریابی مدل‌ها، حافظه گفتگو، ابزارهای مرورگر، API و اتصال‌های مجاز کاربران توسعه داده می‌شود.
+
+تمرکز فنی من در این پروژه:
+- طراحی معماری Cloudflare-first و استفاده از فناوری‌های Workers، D1، Workers AI، AI Gateway و Vectorize
+- یکپارچه‌سازی مدل‌ها و ابزارهای هوش مصنوعی
+- طراحی مرزهای امنیتی، مجوزهای دسترسی و جداسازی اطلاعات کاربران
+- توسعه حافظه گفتگو و مسیرهای بازیابی دانش سازمانی (RAG)
+- توجه به هزینه، کارایی، نگهداری‌پذیری و آمادگی عملیاتی
+- طراحی تجربه فارسی و راست‌چین (RTL) به‌عنوان یکی از نیازهای اصلی محصول
+
+جهت‌گیری بعدی VORTEX، کمک به تیم‌ها برای کار امن و مؤثر با اسناد و دانش سازمانی است. قابلیت‌های در حال طراحی و توسعه، تا زمان پیاده‌سازی و تأیید در محیط عملیاتی، به‌عنوان نقشه راه معرفی می‌شوند نه امکانات قطعی محصول.
+
+برای من فناوری زمانی ارزشمند است که یک مسئله واقعی را حل کند و در عمل **قابل‌اتکا، امن، قابل‌نگهداری و متناسب با هزینه سازمان** باشد.
 
 ---
 
 ### Learn • Design • Implement • Troubleshoot • Build
-
